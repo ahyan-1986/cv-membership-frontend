@@ -1,0 +1,236 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3b5bdb;
+  --color-primary-dark: #2f4ac7;
+  --color-primary-light: #748ffc;
+  --color-accent: #7950f2;
+  --color-surface: #f8f9ff;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* ── Brand CSS custom properties (change per theme) ── */
+:root {
+  --brand-500: 16 185 129;
+  --brand-600: 5 150 105;
+  --brand-100: 209 250 229;
+  --brand-hex: #10b981;
+  --brand-dark-hex: #059669;
+  --brand-bg-hex: #ecfdf5;
+
+  /* ── Surface / mode tokens (default: light) ── */
+  --bg-page: #f9fafb;
+  --bg-surface: #ffffff;
+  --border-subtle: #f3f4f6;
+  --border-default: #e5e7eb;
+  --text-1: #111827;
+  --text-2: #374151;
+  --text-3: #6b7280;
+  --text-4: #9ca3af;
+  --hover-bg: #f3f4f6;
+  --hover-text: #1f2937;
+}
+
+.dashboard-shell[data-theme="indigo"],
+[data-theme="indigo"] .dashboard-shell {
+  --brand-500: 59 91 219;
+  --brand-600: 47 74 199;
+  --brand-100: 238 242 255;
+  --brand-hex: #3b5bdb;
+  --brand-dark-hex: #2f4ac7;
+  --brand-bg-hex: #eef2ff;
+}
+
+.dashboard-shell[data-theme="violet"],
+[data-theme="violet"] .dashboard-shell {
+  --brand-500: 121 80 242;
+  --brand-600: 103 65 217;
+  --brand-100: 243 240 255;
+  --brand-hex: #7950f2;
+  --brand-dark-hex: #6741d9;
+  --brand-bg-hex: #f3f0ff;
+}
+
+.dashboard-shell[data-theme="emerald"],
+[data-theme="emerald"] .dashboard-shell {
+  --brand-500: 5 150 105;
+  --brand-600: 4 120 87;
+  --brand-100: 236 253 245;
+  --brand-hex: #059669;
+  --brand-dark-hex: #047857;
+  --brand-bg-hex: #ecfdf5;
+}
+
+.dashboard-shell[data-theme="rose"],
+[data-theme="rose"] .dashboard-shell {
+  --brand-500: 225 29 72;
+  --brand-600: 190 18 60;
+  --brand-100: 255 241 242;
+  --brand-hex: #e11d48;
+  --brand-dark-hex: #be123c;
+  --brand-bg-hex: #fff1f2;
+}
+
+.dashboard-shell[data-theme="amber"],
+[data-theme="amber"] .dashboard-shell {
+  --brand-500: 217 119 6;
+  --brand-600: 180 83 9;
+  --brand-100: 255 251 235;
+  --brand-hex: #d97706;
+  --brand-dark-hex: #b45309;
+  --brand-bg-hex: #fffbeb;
+}
+
+.dashboard-shell[data-theme="teal"],
+[data-theme="teal"] .dashboard-shell {
+  --brand-500: 13 148 136;
+  --brand-600: 15 118 110;
+  --brand-100: 240 253 250;
+  --brand-hex: #0d9488;
+  --brand-dark-hex: #0f766e;
+  --brand-bg-hex: #f0fdfa;
+}
+
+/* ── Dark mode surface overrides (scoped to dashboard only) ── */
+[data-mode="dark"] .dashboard-shell {
+  --bg-page: #0f172a;
+  --bg-surface: #1e293b;
+  --border-subtle: #334155;
+  --border-default: #475569;
+  --text-1: #f1f5f9;
+  --text-2: #cbd5e1;
+  --text-3: #94a3b8;
+  --text-4: #64748b;
+  --hover-bg: #334155;
+  --hover-text: #f1f5f9;
+}
+
+/* Smooth theme & mode colour transitions */
+html {
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-surface);
+  color: var(--text-1);
+}
+
+@layer components {
+  /* Navbar top accent stripe — 3 px brand colour line at very top of page */
+  .nav-top-accent {
+    border-top: 3px solid rgb(var(--brand-500));
+  }
+
+  /* Active sidebar pill glow */
+  .sidebar-active-glow {
+    box-shadow: 0 2px 8px rgb(var(--brand-500) / 0.30);
+  }
+}
+
+@layer utilities {
+  /* Brand utilities — respond to data-theme */
+  .bg-brand    { background-color: rgb(var(--brand-500)); }
+  .bg-brand-600{ background-color: rgb(var(--brand-600)); }
+  .bg-brand-bg { background-color: rgb(var(--brand-100)); }
+  .text-brand  { color: rgb(var(--brand-500)); }
+  .border-brand{ border-color: rgb(var(--brand-500)); }
+
+  /* Brand gradient (used in hero / cards) — follows active theme */
+  .gradient-brand, .gradient-primary {
+    background: linear-gradient(135deg, rgb(var(--brand-500)) 0%, rgb(var(--brand-600)) 100%);
+  }
+  .gradient-hero {
+    background: linear-gradient(135deg, #064e3b 0%, #059669 40%, #34d399 100%);
+  }
+  .hero-enterprise {
+    background: linear-gradient(135deg, #022c22 0%, #047857 30%, #10b981 65%, #6ee7b7 100%);
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); opacity: 0.2; }
+    50% { transform: translateY(-20px) scale(1.2); opacity: 0.5; }
+  }
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes slide-in-right {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+  .animate-slide-in-right {
+    animation: slide-in-right 0.25s ease-out;
+  }
+
+  /* Enterprise hero — clean corporate look */
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #3b5bdb, #7950f2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .card-shadow {
+    box-shadow: 0 2px 16px rgba(59, 91, 219, 0.1);
+  }
+  .card-shadow-hover {
+    box-shadow: 0 8px 32px rgba(59, 91, 219, 0.18);
+  }
+}
+
+/* ── Global dark mode overrides ── */
+/* Scoped to .dashboard-shell so landing/login pages are never affected */
+[data-mode="dark"] .dashboard-shell .bg-white   { background-color: var(--bg-surface); }
+[data-mode="dark"] .dashboard-shell .bg-gray-50 { background-color: var(--bg-page); }
+[data-mode="dark"] .dashboard-shell .bg-gray-100{ background-color: #334155; }
+[data-mode="dark"] .dashboard-shell .bg-gray-200{ background-color: #475569; }
+
+[data-mode="dark"] .dashboard-shell .text-gray-900 { color: var(--text-1); }
+[data-mode="dark"] .dashboard-shell .text-gray-800 { color: var(--text-1); }
+[data-mode="dark"] .dashboard-shell .text-gray-700 { color: var(--text-2); }
+[data-mode="dark"] .dashboard-shell .text-gray-600 { color: var(--text-2); }
+[data-mode="dark"] .dashboard-shell .text-gray-500 { color: var(--text-3); }
+[data-mode="dark"] .dashboard-shell .text-gray-400 { color: var(--text-4); }
+[data-mode="dark"] .dashboard-shell .text-gray-300 { color: var(--text-4); }
+
+[data-mode="dark"] .dashboard-shell .border-gray-100 { border-color: var(--border-subtle); }
+[data-mode="dark"] .dashboard-shell .border-gray-200 { border-color: var(--border-default); }
+[data-mode="dark"] .dashboard-shell .border-gray-300 { border-color: var(--border-default); }
+
+[data-mode="dark"] .dashboard-shell .divide-gray-100 > * + * { border-color: var(--border-subtle); }
+[data-mode="dark"] .dashboard-shell .divide-gray-200 > * + * { border-color: var(--border-default); }
+
+[data-mode="dark"] .dashboard-shell .card-shadow       { box-shadow: 0 2px 16px rgba(0,0,0,0.4); }
+[data-mode="dark"] .dashboard-shell .card-shadow-hover { box-shadow: 0 8px 32px rgba(0,0,0,0.5); }
+
+/* Dark-mode logo invert */
+[data-mode="dark"] .dashboard-shell .logo-adaptive { filter: brightness(0) invert(1); }
+
+/* ── Dark mode form inputs / selects ── */
+[data-mode="dark"] .dashboard-shell input:not([type="checkbox"]):not([type="radio"]) {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  color-scheme: dark;
+}
+[data-mode="dark"] .dashboard-shell input:not([type="checkbox"]):not([type="radio"])::placeholder {
+  color: #475569;
+}
+[data-mode="dark"] .dashboard-shell select {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  color-scheme: dark;
+}
+
