@@ -23,7 +23,7 @@ export function MarketingFooter() {
             <img
               src="/containerverse-logo-white.svg"
               alt="Containerverse Membership"
-              className="h-8 w-auto brightness-0 invert mb-4"
+              className="h-8 w-auto mb-4"
             />
             <p className="text-sm font-semibold text-gray-400 mb-3">
               SME Member Ecosystem Platform

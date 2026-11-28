@@ -410,8 +410,8 @@ export default function InteractiveSpinWheelModal({
         {/* Header - Sticky at top so Close button is ALWAYS visible */}
         <div className="sticky top-0 z-30 shrink-0 bg-gradient-to-r from-amber-500 via-amber-600 to-yellow-500 px-5 py-3.5 sm:px-6 sm:py-4 text-white flex items-center justify-between shadow-md">
           <div className="flex items-center gap-3">
-            <div className="bg-white/95 px-2 py-1 rounded-xl shadow-xs shrink-0">
-              <img src="/containerverse-logo-white.svg" alt="Containerverse" className="h-8 w-auto object-contain" />
+            <div className="bg-white/95 px-2.5 py-1.5 rounded-xl shadow-xs shrink-0">
+              <img src="/containerverse-logo-dark.svg" alt="Containerverse" className="h-7 w-auto object-contain" />
             </div>
             <div>
               <h3 className="font-black text-lg sm:text-xl leading-tight">
