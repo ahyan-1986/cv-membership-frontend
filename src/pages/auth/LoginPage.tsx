@@ -230,75 +230,75 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-[#f0fdf4] via-[#f8fafc] to-[#ecfdf5] flex">
-      {/* Left decorative branding panel */}
-      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-emerald-950 via-teal-900 to-emerald-900 flex-col justify-between p-12 relative overflow-hidden text-white shadow-2xl">
-        {/* Background decorative glows */}
+    <div className="min-h-screen bg-gradient-to-br from-[#f0f9ff] via-[#f8fafc] to-[#eef2ff] flex">
+      {/* Left decorative branding panel (light sky-blue palette) */}
+      <div className="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-sky-50 via-blue-50 to-indigo-50 border-r border-sky-100 flex-col justify-between p-12 relative overflow-hidden text-slate-900">
+        {/* Background decorative soft glows */}
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-10 left-10 w-80 h-80 bg-emerald-500/20 rounded-full blur-3xl" />
-          <div className="absolute bottom-10 right-10 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl" />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-teal-400/10 rounded-full blur-2xl" />
+          <div className="absolute top-10 left-10 w-80 h-80 bg-sky-300/30 rounded-full blur-3xl" />
+          <div className="absolute bottom-10 right-10 w-96 h-96 bg-indigo-200/30 rounded-full blur-3xl" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-cyan-200/25 rounded-full blur-2xl" />
         </div>
 
         {/* Top Logo Badge */}
         <div className="relative z-10">
           <Link to="/" className="inline-block">
-            <div className="bg-white/95 backdrop-blur-md px-6 py-4 rounded-2xl shadow-xl border border-white/40 transition-transform hover:scale-105 inline-flex items-center">
-              <img src="/logo_horizontal.png" alt="Lai Lai Kopitiam" className="h-14 w-auto object-contain" />
+            <div className="bg-gradient-to-r from-sky-600 to-blue-600 px-6 py-4 rounded-2xl shadow-lg shadow-sky-200/60 border border-sky-400/30 transition-transform hover:scale-105 inline-flex items-center">
+              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-10 w-auto object-contain" />
             </div>
           </Link>
         </div>
 
         {/* Center Main Copy & Highlights */}
         <div className="relative z-10 my-auto py-8">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-4">
-            <span>Lai Lai Kopitiam</span>
-            <span className="text-emerald-400/50">•</span>
-            <span>Admin Terminal</span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-100 border border-sky-200 text-sky-700 text-xs font-bold uppercase tracking-wider mb-4">
+            <span>Containerverse</span>
+            <span className="text-sky-400">•</span>
+            <span>Membership Core</span>
           </div>
 
-          <h2 className="text-4xl xl:text-5xl font-black text-white mb-4 leading-tight tracking-tight">
-            Lai Yan Dining (来宴)<br />
-            <span className="text-emerald-300">Admin Portal</span>
+          <h2 className="text-4xl xl:text-5xl font-black text-slate-900 mb-4 leading-tight tracking-tight">
+            Containerverse<br />
+            <span className="text-sky-600">Admin Portal</span>
           </h2>
-          <p className="text-white/80 text-base max-w-lg mb-8 leading-relaxed">
-            Manage customer credit top-ups, redemption PINs, lucky draw spin wheels, and promotional campaign offers.
+          <p className="text-slate-600 text-base max-w-lg mb-8 leading-relaxed">
+            Manage member credit top-ups, redemption PINs, lucky draw spin wheels, and promotional campaign offers.
           </p>
 
-          {/* Operational feature highlights (replaces fake stats) */}
+          {/* Operational feature highlights */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-lg">
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10 space-y-1">
-              <div className="flex items-center gap-2 text-emerald-300 font-bold text-sm">
+            <div className="bg-white/80 backdrop-blur-md rounded-2xl p-4 border border-sky-100 shadow-xs space-y-1">
+              <div className="flex items-center gap-2 text-sky-700 font-bold text-sm">
                 <span>⚡</span> Quick Counter Operations
               </div>
-              <p className="text-xs text-white/70">
+              <p className="text-xs text-slate-600">
                 Instant customer lookup, top-up terminal, and balance credit spend with receipt confirmation.
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10 space-y-1">
-              <div className="flex items-center gap-2 text-amber-300 font-bold text-sm">
+            <div className="bg-white/80 backdrop-blur-md rounded-2xl p-4 border border-sky-100 shadow-xs space-y-1">
+              <div className="flex items-center gap-2 text-amber-600 font-bold text-sm">
                 <span>🎡</span> Lucky Draw Spin Wheel
               </div>
-              <p className="text-xs text-white/70">
+              <p className="text-xs text-slate-600">
                 Interactive counter spin wheel with automated prize awarding and spin history logs.
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10 space-y-1">
-              <div className="flex items-center gap-2 text-sky-300 font-bold text-sm">
+            <div className="bg-white/80 backdrop-blur-md rounded-2xl p-4 border border-sky-100 shadow-xs space-y-1">
+              <div className="flex items-center gap-2 text-indigo-600 font-bold text-sm">
                 <span>🔒</span> PIN-Protected Security
               </div>
-              <p className="text-xs text-white/70">
+              <p className="text-xs text-slate-600">
                 Private 6-digit customer PIN verification for credit spend and direct admin account reset.
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10 space-y-1">
-              <div className="flex items-center gap-2 text-purple-300 font-bold text-sm">
+            <div className="bg-white/80 backdrop-blur-md rounded-2xl p-4 border border-sky-100 shadow-xs space-y-1">
+              <div className="flex items-center gap-2 text-teal-600 font-bold text-sm">
                 <span>📊</span> Real-Time Analytics
               </div>
-              <p className="text-xs text-white/70">
+              <p className="text-xs text-slate-600">
                 Live visibility on daily top-ups, customer redemption rates, and spin prize analytics.
               </p>
             </div>
@@ -306,9 +306,9 @@ export default function LoginPage() {
         </div>
 
         {/* Footer info */}
-        <div className="relative z-10 text-xs text-white/50 flex items-center justify-between">
-          <span>© {new Date().getFullYear()} Lai Lai Kopitiam · All Rights Reserved</span>
-          <span>Outlet Management System</span>
+        <div className="relative z-10 text-xs text-slate-500 flex items-center justify-between">
+          <span>© {new Date().getFullYear()} Containerverse · All Rights Reserved</span>
+          <span>Membership &amp; Loyalty Core</span>
         </div>
       </div>
 
@@ -317,8 +317,8 @@ export default function LoginPage() {
         <div className="w-full max-w-md">
           {/* Mobile larger logo */}
           <Link to="/" className="flex items-center justify-center mb-8 lg:hidden">
-            <div className="bg-white p-3.5 rounded-2xl shadow-lg border border-gray-100">
-              <img src="/logo_horizontal.png" alt="Lai Lai Kopitiam" className="h-12 w-auto object-contain" />
+            <div className="bg-gradient-to-r from-sky-600 to-blue-600 px-5 py-3.5 rounded-2xl shadow-lg border border-sky-400/30">
+              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-9 w-auto object-contain" />
             </div>
           </Link>
 

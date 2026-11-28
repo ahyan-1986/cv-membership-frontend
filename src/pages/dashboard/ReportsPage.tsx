@@ -458,7 +458,7 @@ export default function ReportsPage() {
             </div>
             <h1 className="text-2xl font-black text-[var(--text-1)]">Analytics & Reports</h1>
           </div>
-          <p className="text-sm text-[var(--text-4)]">Lai Lai Kopitiam Membership · Business Intelligence</p>
+          <p className="text-sm text-[var(--text-4)]">Containerverse Membership · Business Intelligence</p>
         </div>
         <div className="flex items-center gap-2">
           {/* Period selector */}

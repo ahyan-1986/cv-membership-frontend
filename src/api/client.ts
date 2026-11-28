@@ -8,44 +8,44 @@ const BASE_URL = env.API_BASE_URL;
 // ─── Token storage helpers ────────────────────────────────────────────────────
 export const tokenStorage = {
   getToken: () => {
-    const t = localStorage.getItem('llk_token');
+    const t = localStorage.getItem('cv_token');
     return t && t !== 'undefined' && t !== 'null' ? t : null;
   },
   getRefreshToken: () => {
-    const t = localStorage.getItem('llk_refresh_token');
+    const t = localStorage.getItem('cv_refresh_token');
     return t && t !== 'undefined' && t !== 'null' ? t : null;
   },
   setTokens: (token: string, refreshToken: string) => {
     if (!token || !refreshToken) return;
-    localStorage.setItem('llk_token', token);
-    localStorage.setItem('llk_refresh_token', refreshToken);
+    localStorage.setItem('cv_token', token);
+    localStorage.setItem('cv_refresh_token', refreshToken);
   },
   clear: () => {
-    localStorage.removeItem('llk_token');
-    localStorage.removeItem('llk_refresh_token');
-    localStorage.removeItem('llk_project_id');
-    localStorage.removeItem('llk_default_project_id');
-    localStorage.removeItem('llk_user');
+    localStorage.removeItem('cv_token');
+    localStorage.removeItem('cv_refresh_token');
+    localStorage.removeItem('cv_project_id');
+    localStorage.removeItem('cv_default_project_id');
+    localStorage.removeItem('cv_user');
   },
-  getProjectId: () => localStorage.getItem('llk_project_id'),
-  setProjectId: (id: string) => localStorage.setItem('llk_project_id', id),
-  getDefaultProjectId: () => localStorage.getItem('llk_default_project_id'),
-  setDefaultProjectId: (id: string) => localStorage.setItem('llk_default_project_id', id),
+  getProjectId: () => localStorage.getItem('cv_project_id'),
+  setProjectId: (id: string) => localStorage.setItem('cv_project_id', id),
+  getDefaultProjectId: () => localStorage.getItem('cv_default_project_id'),
+  setDefaultProjectId: (id: string) => localStorage.setItem('cv_default_project_id', id),
 };
 
 // ─── User cache (avoids verify-token calls on every page load) ────────────────
 export const userStorage = {
   get: (): { email: string; appProjectList: string[] } | null => {
     try {
-      const raw = localStorage.getItem('llk_user');
+      const raw = localStorage.getItem('cv_user');
       return raw ? JSON.parse(raw) : null;
     } catch {
       return null;
     }
   },
   set: (user: { email: string; appProjectList: string[] }) =>
-    localStorage.setItem('llk_user', JSON.stringify(user)),
-  clear: () => localStorage.removeItem('llk_user'),
+    localStorage.setItem('cv_user', JSON.stringify(user)),
+  clear: () => localStorage.removeItem('cv_user'),
 };
 
 // ─── Axios instance ───────────────────────────────────────────────────────────

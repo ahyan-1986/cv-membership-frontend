@@ -637,7 +637,7 @@ export default function OrdersPage() {
   }, [rawOrders, viewAll, searchText, typeFilter, statusFilter]);
   const total: number = activeQuery.data?.total ?? 0;
   const totalPages = Math.ceil(total / size);
-  const projectName = activeProject?.name ?? 'Lai Lai Kopitiam';
+  const projectName = activeProject?.name ?? 'Containerverse';
   const variantLookup = useMemo(() => {
     const map = new Map<string, MerchandiseVariantLookup>();
     for (const p of merchProductsQuery.data?.data ?? []) {

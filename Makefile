@@ -17,4 +17,4 @@ build:
 # no build args needed. Set VITE_API_BASE_URL, VITE_FACEBOOK_APP_ID etc. when
 # running the container (docker run -e / Kubernetes env / docker-compose env).
 docker-build:
-	docker build -t colink-frontend:latest .
+	docker build -t cv-membership-frontend:latest .

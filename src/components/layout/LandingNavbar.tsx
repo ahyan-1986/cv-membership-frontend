@@ -13,7 +13,7 @@ export function LandingNavbar({ onScrollTo }: LandingNavbarProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center">
-          <img src="/logo_horizontal.png" alt="Lai Lai Kopitiam" className="h-9 w-auto" />
+          <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-9 w-auto" />
         </Link>
 
         {/* Nav links */}

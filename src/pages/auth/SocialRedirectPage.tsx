@@ -85,7 +85,7 @@ export default function SocialRedirectPage() {
               onClick={() => navigate('/', { replace: true })}
               className="text-sm text-blue-600 hover:underline"
             >
-              Go to Lai Lai Kopitiam
+              Go to Containerverse
             </button>
           </>
         ) : redirected ? (
@@ -112,7 +112,7 @@ export default function SocialRedirectPage() {
 
         {/* Branding */}
         <div className="mt-8 pt-4 border-t border-gray-100">
-          <span className="text-xs text-gray-300">Powered by Lai Lai Kopitiam</span>
+          <span className="text-xs text-gray-300">Powered by Containerverse</span>
         </div>
       </div>
     </div>

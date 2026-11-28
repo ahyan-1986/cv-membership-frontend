@@ -21,8 +21,8 @@ export function MarketingFooter() {
           {/* Brand */}
           <div>
             <img
-              src="/logo_horizontal.png"
-              alt="LLK-MEMBERSHIP"
+              src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg"
+              alt="Containerverse Membership"
               className="h-8 w-auto brightness-0 invert mb-4"
             />
             <p className="text-sm font-semibold text-gray-400 mb-3">
@@ -67,7 +67,7 @@ export function MarketingFooter() {
             </ul>
             <div className="mt-8">
               <p className="text-xs text-gray-600 leading-relaxed">
-                Lai Lai Kopitiam Sdn Bhd<br />
+                Containerverse<br />
                 (0515009D / 200001012403)<br />
                 Malaysia
               </p>
@@ -76,7 +76,7 @@ export function MarketingFooter() {
         </div>
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-600">
-          Copyright &copy; {new Date().getFullYear()} Lai Lai Kopitiam Sdn Bhd. All rights reserved.
+          Copyright &copy; {new Date().getFullYear()} Containerverse. All rights reserved.
         </div>
       </div>
     </footer>

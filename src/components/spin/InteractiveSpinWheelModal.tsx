@@ -411,7 +411,7 @@ export default function InteractiveSpinWheelModal({
         <div className="sticky top-0 z-30 shrink-0 bg-gradient-to-r from-amber-500 via-amber-600 to-yellow-500 px-5 py-3.5 sm:px-6 sm:py-4 text-white flex items-center justify-between shadow-md">
           <div className="flex items-center gap-3">
             <div className="bg-white/95 px-2 py-1 rounded-xl shadow-xs shrink-0">
-              <img src="/logo_vertical.png" alt="LLK" className="h-8 w-auto object-contain" />
+              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-8 w-auto object-contain" />
             </div>
             <div>
               <h3 className="font-black text-lg sm:text-xl leading-tight">

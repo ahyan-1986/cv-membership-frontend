@@ -158,8 +158,8 @@ export default function JoinPage() {
         {!isLoading && projectInfo && (
           <div className="bg-white rounded-3xl shadow-xl border border-emerald-100/60 p-8 space-y-6">
             <div className="text-center pb-2 border-b border-gray-100">
-              <img src="/logo_vertical.png" alt="Lai Lai Kopitiam" className="h-20 w-auto mx-auto mb-3 object-contain drop-shadow-sm" />
-              <h2 className="text-xl font-black text-gray-900">Join Lai Lai Kopitiam Rewards</h2>
+              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-20 w-auto mx-auto mb-3 object-contain drop-shadow-sm" />
+              <h2 className="text-xl font-black text-gray-900">Join Containerverse Rewards</h2>
               <p className="text-xs text-gray-500 mt-1">Register to start earning credit cashbacks & lucky draw rewards</p>
             </div>
 

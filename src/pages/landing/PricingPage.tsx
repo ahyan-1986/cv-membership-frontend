@@ -85,12 +85,12 @@ const FAQS = [
     a: "Setup assistance is included with all plans. Complex custom configurations may involve a one-time project fee — we'll discuss this upfront.",
   },
   {
-    q: 'Do I need technical knowledge to use LLK-MEMBERSHIP?',
+    q: 'Do I need technical knowledge to use Containerverse Membership?',
     a: 'No. Our team handles the initial configuration and provides onboarding support so you can start using the system quickly.',
   },
   {
     q: 'Can I cancel anytime?',
-    a: 'Yes. LLK-MEMBERSHIP is billed monthly. You can cancel or adjust your plan at any time with no lock-in contracts.',
+    a: 'Yes. Containerverse Membership is billed monthly. You can cancel or adjust your plan at any time with no lock-in contracts.',
   },
 ];
 

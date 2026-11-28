@@ -48,7 +48,7 @@ export default function CreateProjectPage() {
     <div className="max-w-lg mx-auto">
       <div className="mb-8">
         <h1 className="text-2xl font-bold text-gray-900">Create New Association</h1>
-        <p className="text-sm text-gray-500 mt-0.5">Set up a new association on LLK-MEMBERSHIP</p>
+        <p className="text-sm text-gray-500 mt-0.5">Set up a new association on Containerverse Membership</p>
       </div>
 
       <Card>

@@ -66,7 +66,7 @@ export default function AboutPage() {
                 </span>
               </h1>
               <p className="text-lg text-gray-500 leading-relaxed max-w-xl mx-auto lg:mx-0">
-                LLK-MEMBERSHIP was built by a team who understands the real challenges SMEs face — not
+                Containerverse Membership was built by a team who understands the real challenges SMEs face — not
                 theorists, but practitioners who've lived it.
               </p>
             </div>
@@ -87,7 +87,7 @@ export default function AboutPage() {
           <p className="text-sm font-semibold text-[#2563eb] tracking-widest uppercase mb-4">Who We Are</p>
           <div className="space-y-5 text-gray-600 text-lg leading-relaxed">
             <p>
-              LLK-MEMBERSHIP was created by a team with real experience in software customization, business
+              Containerverse Membership was created by a team with real experience in software customization, business
               process automation, and digital transformation.
             </p>
             <p>
@@ -96,7 +96,7 @@ export default function AboutPage() {
               support long-term growth.
             </p>
             <p className="font-semibold text-gray-900">
-              That is why LLK-MEMBERSHIP focuses on one clear mission: helping businesses build their own
+              That is why Containerverse Membership focuses on one clear mission: helping businesses build their own
               member ecosystem.
             </p>
           </div>
@@ -204,7 +204,7 @@ export default function AboutPage() {
             Practical. Modular. Growth-focused.
           </h2>
           <p className="text-blue-200 text-lg leading-relaxed mb-8">
-            We don't believe every SME needs a massive system from day one. LLK-MEMBERSHIP is designed to
+            We don't believe every SME needs a massive system from day one. Containerverse Membership is designed to
             start with what matters most, then connect more modules as the business grows.
           </p>
           <Link to="/contact">

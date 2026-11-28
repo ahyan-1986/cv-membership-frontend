@@ -119,7 +119,7 @@ export default function RegisterCustomerPage() {
           <h1 className="text-2xl font-black text-[var(--text-1)]">Customer Registration</h1>
           <p className="text-sm text-[var(--text-4)] mt-0.5">
             Register new membership account for{' '}
-            <span className="font-semibold text-[var(--text-2)]">{activeProject?.name ?? 'Lai Lai Kopitiam'}</span>
+            <span className="font-semibold text-[var(--text-2)]">{activeProject?.name ?? 'Containerverse'}</span>
           </p>
         </div>
       </div>
@@ -133,7 +133,7 @@ export default function RegisterCustomerPage() {
 
           <div>
             <span className="text-xs font-bold uppercase tracking-widest text-emerald-600">Membership Created</span>
-            <h2 className="text-3xl font-black text-[var(--text-1)] mt-1">Welcome to Lai Lai Kopitiam!</h2>
+            <h2 className="text-3xl font-black text-[var(--text-1)] mt-1">Welcome to Containerverse!</h2>
             <p className="text-sm text-[var(--text-4)] mt-1 max-w-md mx-auto">
               Account has been registered successfully. Member can now top up credits and enjoy promotional rewards.
             </p>

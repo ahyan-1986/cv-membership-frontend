@@ -8,7 +8,7 @@ export default function RegisterPage() {
       <div className="w-full max-w-md text-center">
         {/* Logo */}
         <Link to="/" className="inline-flex justify-center mb-8">
-          <img src="/logo_vertical.png" alt="Lai Lai Kopitiam" className="h-20 w-auto object-contain drop-shadow-md" />
+          <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-20 w-auto object-contain drop-shadow-md" />
         </Link>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">
@@ -20,7 +20,7 @@ export default function RegisterPage() {
             Access by Invitation Only
           </h1>
           <p className="text-gray-500 mb-2 leading-relaxed">
-            LLK-MEMBERSHIP accounts are created by your association's project manager.
+            Containerverse Membership accounts are created by your association's project manager.
           </p>
           <p className="text-gray-500 mb-8 leading-relaxed">
             If you've been invited, check your email for login credentials or contact your project manager.

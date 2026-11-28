@@ -147,7 +147,7 @@ export default function InvitePage() {
       <div className="min-h-screen bg-gradient-to-br from-[#f0f4ff] via-white to-[#f5f0ff] flex items-center justify-center px-6">
         <div className="w-full max-w-md text-center">
           <Link to="/" className="inline-flex items-center gap-2 mb-10 justify-center">
-            <img src="/logo_vertical.png" alt="LLK-MEMBERSHIP" className="h-10 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse Membership" className="cv-logo-light h-10 w-auto" />
           </Link>
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">
             <AlertCircle size={40} className="mx-auto mb-4 text-red-400" />
@@ -168,7 +168,7 @@ export default function InvitePage() {
       <div className="min-h-screen bg-gradient-to-br from-[#f0f4ff] via-white to-[#f5f0ff] flex items-center justify-center px-6">
         <div className="w-full max-w-md text-center">
           <Link to="/" className="inline-flex items-center gap-2 mb-10 justify-center">
-            <img src="/logo_vertical.png" alt="LLK-MEMBERSHIP" className="h-10 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse Membership" className="cv-logo-light h-10 w-auto" />
           </Link>
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">
             <div className="w-14 h-14 rounded-2xl bg-[#eef2ff] flex items-center justify-center mx-auto mb-4">
@@ -219,7 +219,7 @@ export default function InvitePage() {
       <div className="min-h-screen bg-gradient-to-br from-[#f0f4ff] via-white to-[#f5f0ff] flex items-center justify-center px-6">
         <div className="w-full max-w-md text-center">
           <Link to="/" className="inline-flex items-center gap-2 mb-10 justify-center">
-            <img src="/logo_vertical.png" alt="LLK-MEMBERSHIP" className="h-10 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse Membership" className="cv-logo-light h-10 w-auto" />
           </Link>
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">
             <div className="w-14 h-14 rounded-2xl bg-[#eef2ff] flex items-center justify-center mx-auto mb-4">
@@ -254,7 +254,7 @@ export default function InvitePage() {
       <div className="min-h-screen bg-gradient-to-br from-[#f0f4ff] via-white to-[#f5f0ff] flex items-center justify-center px-6">
         <div className="w-full max-w-md text-center">
           <Link to="/" className="inline-flex items-center gap-2 mb-10 justify-center">
-            <img src="/logo_vertical.png" alt="LLK-MEMBERSHIP" className="h-10 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse Membership" className="cv-logo-light h-10 w-auto" />
           </Link>
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">
             <AlertCircle size={40} className="mx-auto mb-4 text-amber-500" />
@@ -291,7 +291,7 @@ export default function InvitePage() {
       <div className="min-h-screen bg-gradient-to-br from-[#f0f4ff] via-white to-[#f5f0ff] flex items-center justify-center px-6">
         <div className="w-full max-w-md text-center">
           <Link to="/" className="inline-flex items-center gap-2 mb-10 justify-center">
-            <img src="/logo_vertical.png" alt="LLK-MEMBERSHIP" className="h-10 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse Membership" className="cv-logo-light h-10 w-auto" />
           </Link>
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">
             <div className="w-14 h-14 rounded-2xl bg-[#eef2ff] flex items-center justify-center mx-auto mb-4">
@@ -320,7 +320,7 @@ export default function InvitePage() {
       <div className="w-full max-w-md">
         {/* Logo */}
         <Link to="/" className="inline-flex items-center gap-2 mb-10 justify-center w-full">
-          <img src="/logo_vertical.png" alt="LLK-MEMBERSHIP" className="h-10 w-auto" />
+          <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse Membership" className="cv-logo-light h-10 w-auto" />
         </Link>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">

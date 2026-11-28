@@ -2,21 +2,21 @@
  * Runtime environment configuration.
  *
  * In Docker, /config.js is generated at container startup from env vars and sets
- * window.__LLK_ENV__. In local dev, Vite injects import.meta.env at build time.
+ * window.__CV_ENV__. In local dev, Vite injects import.meta.env at build time.
  * This module merges both — runtime values take precedence.
  */
 
-interface LlkEnv {
+interface CvEnv {
   VITE_API_BASE_URL?: string;
   VITE_FACEBOOK_APP_ID?: string;
   VITE_GOOGLE_CLIENT_ID?: string;
   VITE_WS_ENABLED?: string;
 }
 
-const runtimeEnv: LlkEnv = (window as any).__LLK_ENV__ ?? {};
+const runtimeEnv: CvEnv = (window as any).__CV_ENV__ ?? {};
 
 /** Read an env var — prefers runtime (Docker) over build-time (Vite). */
-function get(key: keyof LlkEnv): string {
+function get(key: keyof CvEnv): string {
   return runtimeEnv[key] || (import.meta.env[key] as string) || '';
 }
 

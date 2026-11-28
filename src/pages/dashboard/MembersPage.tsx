@@ -763,7 +763,7 @@ function AddAdminModal({ projectSlug, onClose, onAdded }: {
               type="email"
               value={email}
               onChange={e => setEmail(e.target.value)}
-              placeholder="staff@llk.com"
+              placeholder="staff@containerverse.dev"
               autoFocus
               className="w-full px-4 py-2.5 rounded-xl border border-[var(--border-default)] bg-[var(--hover-bg)] text-[var(--text-1)] text-sm outline-none focus:border-[#3b5bdb]"
             />
@@ -830,7 +830,7 @@ function AddAdminModal({ projectSlug, onClose, onAdded }: {
   );
 }
 
-// ─── Register Customer Modal (LLK credit system) ─────────────────────────────
+// ─── Register Customer Modal (Containerverse credit system) ─────────────────────────────
 function RegisterCustomerModal({ onClose, onRegistered }: {
   onClose: () => void;
   onRegistered: () => void;

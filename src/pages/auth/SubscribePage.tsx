@@ -387,7 +387,7 @@ export default function SubscribePage() {
       const { approveUrl } = orderRes.data.data;
 
       sessionStorage.setItem(
-        'llk_subscribe',
+        'cv_subscribe',
         JSON.stringify({
           ...(isUpgrade ? {} : formData),
           ...(isUpgrade ? {} : { shortCode: (formData as any).shortCode?.toUpperCase() }),
@@ -410,7 +410,7 @@ export default function SubscribePage() {
     const captureStep = searchParams.get('step');
     if (captureStep !== 'capture') return;
 
-    const raw = sessionStorage.getItem('llk_subscribe');
+    const raw = sessionStorage.getItem('cv_subscribe');
     if (!raw) {
       setError('Session expired. Please try again.');
       setStep('plan');
@@ -418,7 +418,7 @@ export default function SubscribePage() {
     }
 
     const saved = JSON.parse(raw);
-    sessionStorage.removeItem('llk_subscribe');
+    sessionStorage.removeItem('cv_subscribe');
 
     setStep('payment');
     setLoading(true);
@@ -522,7 +522,7 @@ export default function SubscribePage() {
       <header className="border-b border-gray-100 bg-white/80 backdrop-blur">
         <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
           <Link to="/" className="flex items-center">
-            <img src="/logo_horizontal.png" alt="Lai Lai Kopitiam" className="h-8 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-8 w-auto" />
           </Link>
           {isUpgrade ? (
             <button onClick={() => navigate('/dashboard')} className="text-sm text-gray-500 hover:text-[#3b5bdb] transition-colors flex items-center gap-1 cursor-pointer">

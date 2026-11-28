@@ -269,7 +269,7 @@ export default function DebugLogsPage() {
           <span className="w-3 h-3 rounded-full bg-red-500/70" />
           <span className="w-3 h-3 rounded-full bg-yellow-500/70" />
           <span className="w-3 h-3 rounded-full bg-emerald-500/70" />
-          <span className="ml-3 text-xs text-slate-500 font-mono">llk-membership-backend — log stream</span>
+          <span className="ml-3 text-xs text-slate-500 font-mono">cv-membership-backend — log stream</span>
           {autoRefresh && (
             <span className="ml-auto flex items-center gap-1 text-xs text-emerald-400">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />

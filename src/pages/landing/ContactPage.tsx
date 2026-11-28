@@ -128,7 +128,7 @@ export default function ContactPage() {
                 </span>
               </h1>
               <p className="text-lg text-gray-500 leading-relaxed max-w-xl">
-                Tell us about your business model. We'll help you understand which LLK-MEMBERSHIP modules
+                Tell us about your business model. We'll help you understand which Containerverse Membership modules
                 are right for your operation and growth plan.
               </p>
             </div>
@@ -328,7 +328,7 @@ export default function ContactPage() {
                       <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-0.5">
                         Company
                       </p>
-                      <p className="text-sm text-gray-700 font-medium">Lai Lai Kopitiam Sdn Bhd</p>
+                      <p className="text-sm text-gray-700 font-medium">Containerverse</p>
                       <p className="text-xs text-gray-400">(0515009D / 200001012403)</p>
                     </div>
                   </div>

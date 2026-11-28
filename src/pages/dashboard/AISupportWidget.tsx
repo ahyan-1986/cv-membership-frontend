@@ -19,7 +19,7 @@ export default function AISupportWidget() {
     {
       id: nextId(),
       role: 'assistant',
-      content: "Hi! I'm the Lai Lai Kopitiam support assistant. How can I help you today?",
+      content: "Hi! I'm the Containerverse support assistant. How can I help you today?",
     },
   ]);
   const [input, setInput] = useState('');
@@ -94,7 +94,7 @@ export default function AISupportWidget() {
             <div className="flex items-center gap-2">
               <Bot className="w-5 h-5 text-white" />
               <span className="text-sm font-semibold text-white">
-                Lai Lai Kopitiam Support
+                Containerverse Support
               </span>
             </div>
             <button
@@ -160,7 +160,7 @@ export default function AISupportWidget() {
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={handleKey}
               disabled={loading}
-              placeholder="Ask me anything about Lai Lai Kopitiam…"
+              placeholder="Ask me anything about Containerverse…"
               className="flex-1 text-sm rounded-xl px-3 py-2 outline-none bg-white text-gray-900 placeholder:text-gray-400 disabled:opacity-50"
               style={{
                 border: '1px solid var(--border-subtle)',

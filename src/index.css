@@ -1,34 +1,44 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #3b5bdb;
-  --color-primary-dark: #2f4ac7;
-  --color-primary-light: #748ffc;
-  --color-accent: #7950f2;
-  --color-surface: #f8f9ff;
+  --color-primary: #0ea5e9;
+  --color-primary-dark: #0284c7;
+  --color-primary-light: #7dd3fc;
+  --color-accent: #6366f1;
+  --color-surface: #f8fafc;
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
-/* ── Brand CSS custom properties (change per theme) ── */
+/* ── Brand CSS custom properties (light-first sky palette) ── */
 :root {
-  --brand-500: 16 185 129;
-  --brand-600: 5 150 105;
-  --brand-100: 209 250 229;
-  --brand-hex: #10b981;
-  --brand-dark-hex: #059669;
-  --brand-bg-hex: #ecfdf5;
+  --brand-500: 14 165 233;
+  --brand-600: 2 132 199;
+  --brand-100: 224 242 254;
+  --brand-hex: #0ea5e9;
+  --brand-dark-hex: #0284c7;
+  --brand-bg-hex: #f0f9ff;
 
   /* ── Surface / mode tokens (default: light) ── */
-  --bg-page: #f9fafb;
+  --bg-page: #f8fafc;
   --bg-surface: #ffffff;
-  --border-subtle: #f3f4f6;
-  --border-default: #e5e7eb;
-  --text-1: #111827;
-  --text-2: #374151;
-  --text-3: #6b7280;
-  --text-4: #9ca3af;
-  --hover-bg: #f3f4f6;
-  --hover-text: #1f2937;
+  --border-subtle: #f1f5f9;
+  --border-default: #e2e8f0;
+  --text-1: #0f172a;
+  --text-2: #334155;
+  --text-3: #64748b;
+  --text-4: #94a3b8;
+  --hover-bg: #f1f5f9;
+  --hover-text: #0f172a;
+}
+
+.dashboard-shell[data-theme="sky"],
+[data-theme="sky"] .dashboard-shell {
+  --brand-500: 14 165 233;
+  --brand-600: 2 132 199;
+  --brand-100: 224 242 254;
+  --brand-hex: #0ea5e9;
+  --brand-dark-hex: #0284c7;
+  --brand-bg-hex: #f0f9ff;
 }
 
 .dashboard-shell[data-theme="indigo"],
@@ -146,10 +156,10 @@ body {
     background: linear-gradient(135deg, rgb(var(--brand-500)) 0%, rgb(var(--brand-600)) 100%);
   }
   .gradient-hero {
-    background: linear-gradient(135deg, #064e3b 0%, #059669 40%, #34d399 100%);
+    background: linear-gradient(135deg, #0284c7 0%, #38bdf8 50%, #818cf8 100%);
   }
   .hero-enterprise {
-    background: linear-gradient(135deg, #022c22 0%, #047857 30%, #10b981 65%, #6ee7b7 100%);
+    background: linear-gradient(135deg, #0369a1 0%, #0ea5e9 45%, #38bdf8 80%, #bae6fd 100%);
   }
 
   @keyframes float {
@@ -216,8 +226,15 @@ body {
 [data-mode="dark"] .dashboard-shell .card-shadow       { box-shadow: 0 2px 16px rgba(0,0,0,0.4); }
 [data-mode="dark"] .dashboard-shell .card-shadow-hover { box-shadow: 0 8px 32px rgba(0,0,0,0.5); }
 
-/* Dark-mode logo invert */
-[data-mode="dark"] .dashboard-shell .logo-adaptive { filter: brightness(0) invert(1); }
+/* White SVG logo adaptation: crisp Containerverse sky-slate on light backgrounds, pure white in dark mode */
+.cv-logo-light,
+.logo-adaptive {
+  filter: brightness(0) saturate(100%) invert(24%) sepia(64%) saturate(1650%) hue-rotate(184deg) brightness(92%) contrast(96%);
+}
+[data-mode="dark"] .dashboard-shell .cv-logo-light,
+[data-mode="dark"] .dashboard-shell .logo-adaptive {
+  filter: none;
+}
 
 /* ── Dark mode form inputs / selects ── */
 [data-mode="dark"] .dashboard-shell input:not([type="checkbox"]):not([type="radio"]) {

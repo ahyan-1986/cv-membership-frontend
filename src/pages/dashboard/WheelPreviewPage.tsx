@@ -366,7 +366,7 @@ function distributeWheelSlices(activePrizes: SpinPrize[]): WheelSliceItem[] {
 export default function WheelPreviewPage() {
   const { activeProject } = useProject();
   const [selectedTierId, setSelectedTierId] = useState<string>(() => {
-    return sessionStorage.getItem('llk_wheel_preview_tier') || 'all';
+    return sessionStorage.getItem('cv_wheel_preview_tier') || 'all';
   });
   const [rotation, setRotation] = useState<number>(0);
   const [spinning, setSpinning] = useState<boolean>(false);
@@ -411,7 +411,7 @@ export default function WheelPreviewPage() {
 
   const handleSelectTier = (tierId: string) => {
     setSelectedTierId(tierId);
-    sessionStorage.setItem('llk_wheel_preview_tier', tierId);
+    sessionStorage.setItem('cv_wheel_preview_tier', tierId);
     handleReset();
   };
 
@@ -421,11 +421,11 @@ export default function WheelPreviewPage() {
       if (selectedTierId === 'all') {
         const firstId = tiers[0].id || 'all';
         setSelectedTierId(firstId);
-        sessionStorage.setItem('llk_wheel_preview_tier', firstId);
+        sessionStorage.setItem('cv_wheel_preview_tier', firstId);
       } else if (selectedTierId !== 'all' && !tiers.some((t) => t.id === selectedTierId)) {
         const firstId = tiers[0].id || 'all';
         setSelectedTierId(firstId);
-        sessionStorage.setItem('llk_wheel_preview_tier', firstId);
+        sessionStorage.setItem('cv_wheel_preview_tier', firstId);
       }
     }
   }, [tiers, selectedTierId]);

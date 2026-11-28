@@ -64,7 +64,7 @@ export default function LandingPage() {
             <div className="relative z-10">
               <img
                 src={heroImg}
-                alt="LLK-MEMBERSHIP Mascots"
+                alt="Containerverse Membership Mascots"
                 className="w-full max-w-2xl mx-auto lg:ml-auto drop-shadow-2xl"
               />
               

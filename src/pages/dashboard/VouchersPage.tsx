@@ -1522,7 +1522,7 @@ export default function VouchersPage() {
                   <div className="p-2.5 rounded-lg bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 text-[11px] text-emerald-900 dark:text-emerald-300 font-mono space-y-1">
                     <p className="font-bold">📱 WhatsApp Template: loyalty_sys_account_item_update_cn_v1</p>
                     <p>
-                      您好 {assignCustomer ? (assignCustomer.firstName || assignCustomer.phone) : '顾客'}，这是您在 Lai Lai Kopitiam 的最新账户活动记录。
+                      您好 {assignCustomer ? (assignCustomer.firstName || assignCustomer.phone) : '顾客'}，这是您在 Containerverse 的最新账户活动记录。
                     </p>
                     <p>· 物品：{assignTitle || '优惠券'}</p>
                     <p>· 系统验证码：VCH-XXXXXX</p>

@@ -188,7 +188,7 @@ export default function OverviewPage() {
           <h1 className="text-2xl font-black text-[var(--text-1)]">
             Business Overview
           </h1>
-          <p className="text-sm text-[var(--text-4)] mt-0.5">{today} · Lai Lai Kopitiam Membership</p>
+          <p className="text-sm text-[var(--text-4)] mt-0.5">{today} · Containerverse Membership</p>
         </div>
         <div className="flex items-center gap-3">
           <Link

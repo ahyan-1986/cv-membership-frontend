@@ -141,7 +141,7 @@ function ConfigTab() {
             <Input
               value={form.webhookVerifyToken}
               onChange={(e) => setForm({ ...form, webhookVerifyToken: e.target.value })}
-              placeholder="e.g. llk_whatsapp_verify_token_2026"
+              placeholder="e.g. cv_whatsapp_verify_token_2026"
             />
             <p className="text-xs text-[var(--text-3)] mt-0.5">Secret token entered in Meta Webhooks dashboard</p>
           </div>
@@ -168,7 +168,7 @@ function ConfigTab() {
             <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
               <span className="font-semibold text-[var(--text-1)] min-w-28">Verify Token:</span>
               <code className="px-2.5 py-1 rounded-lg bg-white dark:bg-neutral-900 border border-[var(--border-subtle)] font-mono text-amber-600 dark:text-amber-400 font-bold select-all">
-                {form.webhookVerifyToken || 'llk_whatsapp_verify_token_2026'}
+                {form.webhookVerifyToken || 'cv_whatsapp_verify_token_2026'}
               </code>
             </div>
           </div>
@@ -1077,6 +1077,17 @@ export default function WhatsAppPage() {
   return (
     <div className="space-y-6">
       <h2 className="text-2xl font-bold text-[var(--text-1)]">WhatsApp</h2>
+
+      {/* Demo mode hold banner */}
+      <div className="rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3 text-sm text-amber-900 flex items-start gap-3">
+        <span className="text-base leading-none mt-0.5">⏸️</span>
+        <div>
+          <p className="font-semibold">WhatsApp Outbound Sending Is On Hold (Demo Mode)</p>
+          <p className="text-xs text-amber-800/90 mt-0.5">
+            All outbound Meta WhatsApp Cloud API calls (notifications, blasts, and template syncs) are paused on the backend to prevent misusing client Meta Business accounts. Set <code className="px-1 py-0.5 rounded bg-amber-100 font-mono text-[11px]">WHATSAPP_SEND_ENABLED=true</code> when ready for production.
+          </p>
+        </div>
+      </div>
 
       {/* Tab nav */}
       <div className="flex gap-1 border-b border-[var(--border-default)]">

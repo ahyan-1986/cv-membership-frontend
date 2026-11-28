@@ -6,7 +6,7 @@ export default function PrivacyPolicyPage() {
       <header className="border-b border-gray-100">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center">
           <Link to="/" className="flex items-center">
-            <img src="/logo_horizontal.png" alt="Lai Lai Kopitiam" className="h-8 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-8 w-auto" />
           </Link>
         </div>
       </header>
@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
           <section>
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">1. Information We Collect</h2>
             <p>
-              When you use Lai Lai Kopitiam, we collect information you provide directly, including your name, email address,
+              When you use Containerverse, we collect information you provide directly, including your name, email address,
               password, and any additional profile details such as phone number, date of birth, and nationality.
               If you create or manage an association, we also collect organisation details, membership records,
               and transaction data processed through the platform.
@@ -81,7 +81,7 @@ export default function PrivacyPolicyPage() {
           <section>
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">7. Cookies</h2>
             <p>
-              Lai Lai Kopitiam uses essential cookies and local storage for authentication (JWT tokens) and user preferences
+              Containerverse uses essential cookies and local storage for authentication (JWT tokens) and user preferences
               (theme, selected project). We do not use third-party tracking or advertising cookies.
             </p>
           </section>
@@ -90,8 +90,8 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">8. Contact</h2>
             <p>
               If you have questions about this policy, please contact us at{' '}
-              <a href="mailto:support@llkmembership.com" className="text-[#3b5bdb] hover:underline">
-                support@llkmembership.com
+              <a href="mailto:support@containerverse.dev" className="text-[#3b5bdb] hover:underline">
+                support@containerverse.dev
               </a>.
             </p>
           </section>
@@ -100,7 +100,7 @@ export default function PrivacyPolicyPage() {
 
       <footer className="border-t border-gray-100 py-6">
         <div className="max-w-4xl mx-auto px-4 text-center text-sm text-gray-400">
-          © {new Date().getFullYear()} Lai Lai Kopitiam. All rights reserved.
+          © {new Date().getFullYear()} Containerverse. All rights reserved.
         </div>
       </footer>
     </div>

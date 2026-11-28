@@ -155,23 +155,21 @@ export function DashboardNavbar({ onMenuClick }: DashboardNavbarProps) {
             <Menu size={20} />
           </button>
           <Link to="/dashboard" className="flex items-center gap-2">
-            <img src="/logo_horizontal.png" alt="Lai Yan Dining & Lai Lai Kopitiam" className="h-9 w-auto object-contain logo-adaptive" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-8 w-auto object-contain logo-adaptive" />
           </Link>
         </div>
 
-        {/* Fixed Company Profile Badge (Exclusive for Lai Yan Dining & Lai Lai Kopitiam) */}
+        {/* Company Profile Badge */}
         <div className="hidden md:flex items-center mx-4">
-          <div className="flex items-center gap-3 px-3.5 py-1.5 rounded-2xl border border-amber-500/20 bg-gradient-to-r from-amber-50/60 via-white to-amber-50/40 dark:from-amber-950/20 dark:via-neutral-900 dark:to-amber-950/10 text-xs font-semibold text-[var(--text-1)] select-none shadow-2xs">
-            <div className="flex items-center gap-1.5 shrink-0">
-              <img src="/logo_vertical.png" alt="Lai Yan Dining & Lai Lai Kopitiam" className="h-6 w-auto object-contain" />
+          <div className="flex items-center gap-3 px-3.5 py-1.5 rounded-2xl border border-sky-200/80 bg-gradient-to-r from-sky-50/80 via-white to-blue-50/60 dark:from-sky-950/30 dark:via-slate-900 dark:to-sky-950/20 text-xs font-semibold text-[var(--text-1)] select-none shadow-2xs">
+            <div className="flex items-center justify-center shrink-0 rounded-lg bg-sky-600 px-2 py-1">
+              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-4 w-auto object-contain" />
             </div>
             <div className="flex flex-col">
-              <span className="truncate max-w-72 font-black text-xs text-[var(--text-1)] tracking-tight">
-                {activeProject?.name === 'Lai Lai Kopitiam Demo'
-                  ? 'Lai Yan Dining & Lai Lai Kopitiam'
-                  : (activeProject?.name ?? 'Lai Yan Dining & Lai Lai Kopitiam')}
+              <span className="truncate max-w-72 font-bold text-xs text-[var(--text-1)] tracking-tight">
+                {activeProject?.name ?? 'Containerverse Demo'}
               </span>
-              <span className="text-[10px] text-[var(--text-4)] font-medium">Official Member System</span>
+              <span className="text-[10px] text-[var(--text-4)] font-medium">Membership &amp; Loyalty Core</span>
             </div>
           </div>
         </div>

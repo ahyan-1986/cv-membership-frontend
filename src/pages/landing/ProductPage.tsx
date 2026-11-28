@@ -298,7 +298,7 @@ export default function ProductPage() {
             </span>
           </h1>
           <p className="text-lg text-gray-500 leading-relaxed max-w-2xl mx-auto">
-            LLK-MEMBERSHIP works like building blocks. Start with Core Member Management, then connect the
+            Containerverse Membership works like building blocks. Start with Core Member Management, then connect the
             modules that match your industry and growth needs.
           </p>
         </div>

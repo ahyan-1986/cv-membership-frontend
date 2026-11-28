@@ -6,7 +6,7 @@ export default function TermsOfServicePage() {
       <header className="border-b border-gray-100">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center">
           <Link to="/" className="flex items-center">
-            <img src="/logo_horizontal.png" alt="Lai Lai Kopitiam" className="h-8 w-auto" />
+            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-8 w-auto" />
           </Link>
         </div>
       </header>
@@ -19,7 +19,7 @@ export default function TermsOfServicePage() {
           <section>
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">1. Acceptance of Terms</h2>
             <p>
-              By creating an account or using the Lai Lai Kopitiam platform, you agree to be bound by these Terms of Service.
+              By creating an account or using the Containerverse platform, you agree to be bound by these Terms of Service.
               If you do not agree, please do not use our services.
             </p>
           </section>
@@ -27,7 +27,7 @@ export default function TermsOfServicePage() {
           <section>
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">2. Service Description</h2>
             <p>
-              Lai Lai Kopitiam is an association and community management platform that allows organisations to manage
+              Containerverse is an association and community management platform that allows organisations to manage
               members, events, payments, rewards, and communications. The platform is provided on a
               subscription basis with different tiers offering varying feature sets and limits.
             </p>
@@ -68,7 +68,7 @@ export default function TermsOfServicePage() {
           <section>
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">6. Association Manager Responsibilities</h2>
             <p>
-              If you create or manage an association on Lai Lai Kopitiam, you are responsible for ensuring that your use of
+              If you create or manage an association on Containerverse, you are responsible for ensuring that your use of
               member data complies with applicable data protection laws. You must have a lawful basis for collecting
               and processing member information, and you must not misuse the data made available to you through
               the platform.
@@ -78,7 +78,7 @@ export default function TermsOfServicePage() {
           <section>
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">7. Intellectual Property</h2>
             <p>
-              The Lai Lai Kopitiam platform, including its design, code, and branding, is owned by Lai Lai Kopitiam. You retain
+              The Containerverse platform, including its design, code, and branding, is owned by Containerverse. You retain
               ownership of any content you upload. By uploading content, you grant us a limited licence to
               host and display that content as part of the service.
             </p>
@@ -87,7 +87,7 @@ export default function TermsOfServicePage() {
           <section>
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">8. Limitation of Liability</h2>
             <p>
-              Lai Lai Kopitiam is provided "as is" without warranties of any kind. To the maximum extent permitted by law,
+              Containerverse is provided "as is" without warranties of any kind. To the maximum extent permitted by law,
               we are not liable for any indirect, incidental, or consequential damages arising from your use of
               the platform. Our total liability is limited to the fees you have paid in the 12 months preceding
               the claim.
@@ -116,8 +116,8 @@ export default function TermsOfServicePage() {
             <h2 className="text-lg font-bold text-gray-900 mt-8 mb-3">11. Contact</h2>
             <p>
               For questions about these terms, contact us at{' '}
-              <a href="mailto:support@llkmembership.com" className="text-[#3b5bdb] hover:underline">
-                support@llkmembership.com
+              <a href="mailto:support@containerverse.dev" className="text-[#3b5bdb] hover:underline">
+                support@containerverse.dev
               </a>.
             </p>
           </section>
@@ -126,7 +126,7 @@ export default function TermsOfServicePage() {
 
       <footer className="border-t border-gray-100 py-6">
         <div className="max-w-4xl mx-auto px-4 text-center text-sm text-gray-400">
-          © {new Date().getFullYear()} Lai Lai Kopitiam. All rights reserved.
+          © {new Date().getFullYear()} Containerverse. All rights reserved.
         </div>
       </footer>
     </div>

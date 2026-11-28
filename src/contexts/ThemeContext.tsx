@@ -9,9 +9,10 @@ import {
 import { authApi } from '@/api/auth';
 import { useAuth } from './AuthContext';
 
-export type ThemeName = 'indigo' | 'violet' | 'emerald' | 'rose' | 'amber' | 'teal';
+export type ThemeName = 'sky' | 'indigo' | 'violet' | 'emerald' | 'rose' | 'amber' | 'teal';
 
 export const THEMES: { name: ThemeName; label: string; hex: string; bgHex: string }[] = [
+  { name: 'sky',     label: 'Sky',     hex: '#0ea5e9', bgHex: '#f0f9ff' },
   { name: 'indigo',  label: 'Indigo',  hex: '#3b5bdb', bgHex: '#eef2ff' },
   { name: 'violet',  label: 'Violet',  hex: '#7950f2', bgHex: '#f3f0ff' },
   { name: 'emerald', label: 'Emerald', hex: '#059669', bgHex: '#ecfdf5' },
@@ -20,7 +21,7 @@ export const THEMES: { name: ThemeName; label: string; hex: string; bgHex: strin
   { name: 'teal',    label: 'Teal',    hex: '#0d9488', bgHex: '#f0fdfa' },
 ];
 
-const STORAGE_KEY = 'cl_ui_theme';
+const STORAGE_KEY = 'cv_ui_theme';
 
 function applyTheme(theme: ThemeName) {
   document.documentElement.dataset.theme = theme;
@@ -36,7 +37,7 @@ const ThemeContext = createContext<ThemeContextType | null>(null);
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setThemeState] = useState<ThemeName>(() => {
     const stored = localStorage.getItem(STORAGE_KEY) as ThemeName | null;
-    return stored ?? 'indigo';
+    return stored ?? 'sky';
   });
 
   const { user } = useAuth();

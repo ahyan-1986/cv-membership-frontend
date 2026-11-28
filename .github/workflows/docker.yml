@@ -8,7 +8,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: ${{ github.repository }}   # ahyan-1986/colink-frontend
+  IMAGE_NAME: ${{ github.repository }}   # ahyan-1986/cv-membership-frontend
 
 jobs:
   build-and-push:
