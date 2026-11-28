@@ -21,7 +21,7 @@ export function MarketingFooter() {
           {/* Brand */}
           <div>
             <img
-              src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg"
+              src="/containerverse-logo-white.svg"
               alt="Containerverse Membership"
               className="h-8 w-auto brightness-0 invert mb-4"
             />

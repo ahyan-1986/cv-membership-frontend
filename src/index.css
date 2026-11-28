@@ -226,14 +226,9 @@ body {
 [data-mode="dark"] .dashboard-shell .card-shadow       { box-shadow: 0 2px 16px rgba(0,0,0,0.4); }
 [data-mode="dark"] .dashboard-shell .card-shadow-hover { box-shadow: 0 8px 32px rgba(0,0,0,0.5); }
 
-/* White SVG logo adaptation: crisp Containerverse sky-slate on light backgrounds, pure white in dark mode */
-.cv-logo-light,
-.logo-adaptive {
-  filter: brightness(0) saturate(100%) invert(24%) sepia(64%) saturate(1650%) hue-rotate(184deg) brightness(92%) contrast(96%);
-}
-[data-mode="dark"] .dashboard-shell .cv-logo-light,
+/* Dark-mode logo invert (light mode uses native /containerverse-logo-dark.svg) */
 [data-mode="dark"] .dashboard-shell .logo-adaptive {
-  filter: none;
+  filter: brightness(0) invert(1);
 }
 
 /* ── Dark mode form inputs / selects ── */

@@ -8,7 +8,7 @@ export default function RegisterPage() {
       <div className="w-full max-w-md text-center">
         {/* Logo */}
         <Link to="/" className="inline-flex justify-center mb-8">
-          <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-20 w-auto object-contain drop-shadow-md" />
+          <img src="/containerverse-logo-dark.svg" alt="Containerverse" className="h-20 w-auto object-contain drop-shadow-md" />
         </Link>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-10">

@@ -24,7 +24,7 @@ export function MarketingNavbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center flex-shrink-0">
-          <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse Membership" className="cv-logo-light h-9 w-auto" />
+          <img src="/containerverse-logo-dark.svg" alt="Containerverse Membership" className="h-9 w-auto" />
         </Link>
 
         {/* Desktop nav */}

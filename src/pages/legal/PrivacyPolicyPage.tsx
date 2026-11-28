@@ -6,7 +6,7 @@ export default function PrivacyPolicyPage() {
       <header className="border-b border-gray-100">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center">
           <Link to="/" className="flex items-center">
-            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-8 w-auto" />
+            <img src="/containerverse-logo-dark.svg" alt="Containerverse" className="h-8 w-auto" />
           </Link>
         </div>
       </header>

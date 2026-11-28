@@ -522,7 +522,7 @@ export default function SubscribePage() {
       <header className="border-b border-gray-100 bg-white/80 backdrop-blur">
         <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
           <Link to="/" className="flex items-center">
-            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="cv-logo-light h-8 w-auto" />
+            <img src="/containerverse-logo-dark.svg" alt="Containerverse" className="h-8 w-auto" />
           </Link>
           {isUpgrade ? (
             <button onClick={() => navigate('/dashboard')} className="text-sm text-gray-500 hover:text-[#3b5bdb] transition-colors flex items-center gap-1 cursor-pointer">

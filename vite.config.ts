@@ -15,17 +15,17 @@ export default defineConfig({
     port: 3000,
     proxy: {
       '/api': {
-        target: 'https://api-gateway.clafoodventure.com',
+        target: 'https://cv-membership-demo-api.containerverse.cloud',
         changeOrigin: true,
         secure: true,
       },
       '/s': {
-        target: 'https://api-gateway.clafoodventure.com',
+        target: 'https://cv-membership-demo-api.containerverse.cloud',
         changeOrigin: true,
         secure: true,
       },
       '/ws': {
-        target: 'https://api-gateway.clafoodventure.com',
+        target: 'https://cv-membership-demo-api.containerverse.cloud',
         changeOrigin: true,
         secure: true,
         ws: true,

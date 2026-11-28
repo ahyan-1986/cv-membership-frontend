@@ -155,7 +155,7 @@ export function DashboardNavbar({ onMenuClick }: DashboardNavbarProps) {
             <Menu size={20} />
           </button>
           <Link to="/dashboard" className="flex items-center gap-2">
-            <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-8 w-auto object-contain logo-adaptive" />
+            <img src="/containerverse-logo-dark.svg" alt="Containerverse" className="h-8 w-auto object-contain logo-adaptive" />
           </Link>
         </div>
 
@@ -163,7 +163,7 @@ export function DashboardNavbar({ onMenuClick }: DashboardNavbarProps) {
         <div className="hidden md:flex items-center mx-4">
           <div className="flex items-center gap-3 px-3.5 py-1.5 rounded-2xl border border-sky-200/80 bg-gradient-to-r from-sky-50/80 via-white to-blue-50/60 dark:from-sky-950/30 dark:via-slate-900 dark:to-sky-950/20 text-xs font-semibold text-[var(--text-1)] select-none shadow-2xs">
             <div className="flex items-center justify-center shrink-0 rounded-lg bg-sky-600 px-2 py-1">
-              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-4 w-auto object-contain" />
+              <img src="/containerverse-logo-white.svg" alt="Containerverse" className="h-4 w-auto object-contain" />
             </div>
             <div className="flex flex-col">
               <span className="truncate max-w-72 font-bold text-xs text-[var(--text-1)] tracking-tight">

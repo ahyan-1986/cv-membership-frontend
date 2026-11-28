@@ -162,7 +162,7 @@ function ConfigTab() {
             <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
               <span className="font-semibold text-[var(--text-1)] min-w-28">Callback URL:</span>
               <code className="px-2.5 py-1 rounded-lg bg-white dark:bg-neutral-900 border border-[var(--border-subtle)] font-mono text-emerald-600 dark:text-emerald-400 font-bold select-all">
-                https://api-gateway.clafoodventure.com/api/public/whatsapp/webhook
+                https://cv-membership-demo-api.containerverse.cloud/api/public/whatsapp/webhook
               </code>
             </div>
             <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">

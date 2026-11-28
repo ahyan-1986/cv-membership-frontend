@@ -244,7 +244,7 @@ export default function LoginPage() {
         <div className="relative z-10">
           <Link to="/" className="inline-block">
             <div className="bg-gradient-to-r from-sky-600 to-blue-600 px-6 py-4 rounded-2xl shadow-lg shadow-sky-200/60 border border-sky-400/30 transition-transform hover:scale-105 inline-flex items-center">
-              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-10 w-auto object-contain" />
+              <img src="/containerverse-logo-white.svg" alt="Containerverse" className="h-10 w-auto object-contain" />
             </div>
           </Link>
         </div>
@@ -318,7 +318,7 @@ export default function LoginPage() {
           {/* Mobile larger logo */}
           <Link to="/" className="flex items-center justify-center mb-8 lg:hidden">
             <div className="bg-gradient-to-r from-sky-600 to-blue-600 px-5 py-3.5 rounded-2xl shadow-lg border border-sky-400/30">
-              <img src="https://containerverse.dev/wp-content/uploads/2025/12/cv-logo-white-word.svg" alt="Containerverse" className="h-9 w-auto object-contain" />
+              <img src="/containerverse-logo-white.svg" alt="Containerverse" className="h-9 w-auto object-contain" />
             </div>
           </Link>
 

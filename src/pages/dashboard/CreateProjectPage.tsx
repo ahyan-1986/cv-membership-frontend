@@ -100,7 +100,7 @@ export default function CreateProjectPage() {
                 }
               />
               <p className="text-xs text-gray-400 mt-1">
-                Your association URL: clafoodventure.com/<strong>{form.projectSlug || 'your-slug'}</strong>
+                Your association URL: cv-membership-demo.containerverse.cloud/<strong>{form.projectSlug || 'your-slug'}</strong>
               </p>
             </div>
 
